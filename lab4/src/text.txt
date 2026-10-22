@@ -1,0 +1,7 @@
+Using the .find_iter() method on a regex::Regex object, you can iterate over the matches found in the input string as shown in the following example which displays all sequences of uppercase characters (with at least two of them) found in the file “text.txt”:
+
+UU
+
+PP
+Using
+KL
