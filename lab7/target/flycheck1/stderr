@@ -1,0 +1,7 @@
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Checking zstd v0.1.0 (/home/joni/NET7212-RUST/lab7/zstd)
+error: could not compile `zstd` (bin "zstd" test) due to 3 previous errors; 1 warning emitted
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `zstd` (bin "zstd") due to 4 previous errors; 1 warning emitted

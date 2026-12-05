@@ -1,0 +1,8 @@
+[package]
+name = "zstd"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+zstd_sys = { package = "zstd-sys", path = "../zstd-sys" }
+thiserror = "2"
